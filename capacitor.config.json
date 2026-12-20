@@ -1,0 +1,16 @@
+{
+    "appId": "com.example.portal.app263532967485572",
+    "appName": "Domicile Elder Support",
+    "webDir": "www",
+    "server": {
+        "url": "https://www.jotform.com/app/263532967485572?portalMobileExport=android",
+        "cleartext": false,
+        "allowNavigation": [
+            "www.jotform.com"
+        ]
+    },
+    "includePlugins": [
+        "@capacitor/app",
+        "@capacitor/device"
+    ]
+}
